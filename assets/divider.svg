@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 34" width="1200" height="34">
+<defs>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#b3121b" stop-opacity="0"/><stop offset="0.5" stop-color="#d8342c"/><stop offset="1" stop-color="#b3121b" stop-opacity="0"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#ffb08a" stop-opacity="0"/><stop offset="0.5" stop-color="#ffd2b8"/><stop offset="1" stop-color="#ffb08a" stop-opacity="0"/></linearGradient>
+<filter id="g" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<clipPath id="c"><rect x="0" y="15" width="1200" height="4"/></clipPath>
+</defs>
+<rect x="0" y="16.5" width="1200" height="1" fill="url(#ln)"/>
+<g clip-path="url(#c)"><rect x="-200" y="15" width="160" height="4" fill="url(#sh)" filter="url(#g)">
+<animate attributeName="x" values="-200;1240" dur="4.5s" repeatCount="indefinite"/></rect></g>
+<g transform="translate(600 17) rotate(45)"><rect x="-5" y="-5" width="10" height="10" fill="#0b0707" stroke="#d8342c" stroke-width="1.4">
+<animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/></rect></g>
+<circle cx="600" cy="17" r="2" fill="#ff3b2f"><animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/></circle>
+</svg>
