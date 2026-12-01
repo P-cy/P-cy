@@ -24,14 +24,6 @@ apps       Flutter · Streamlit · React · Vue · TypeScript
 infra      Docker · AWS · Linux · Firebase · MongoDB
 ```
 
-<img src="./assets/divider.svg" width="100%" />
-
-### III. &nbsp;Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=P-cy&bg_color=0b0708&color=d9d1c7&line=d8342c&point=ff6a3d&area=true&area_color=b3121b&hide_border=true&custom_title=%20" width="100%" alt="Contribution activity" />
-</p>
-
 <p align="center">
   <img src="./assets/footer.svg" width="100%" />
 </p>
